@@ -1,0 +1,1329 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>CarHut</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="header__inner">
+          <a href="#" class="logo">
+            <img src="images/logo.svg" alt="" />
+          </a>
+
+          <nav class="menu">
+            <ul class="menu__list">
+              <li class="menu__item">
+                <a href="index.html" class="menu__link dropdown">Home</a>
+
+                <ul class="dropdown__menu">
+                  <li><a href="index.html#top">Main Home</a></li>
+                  <li><a href="index.html#reviews">Customer Reviews</a></li>
+                  <li><a href="index.html#team">Our Team</a></li>
+                </ul>
+              </li>
+              <li class="menu__item">
+                <a href="listings.html" class="menu__link dropdown">Listings</a>
+                <ul class="dropdown__menu">
+                  <li><a href="listings.html">All Listings</a></li>
+                  <li><a href="listings.html">Featured Cars</a></li>
+                  <li><a href="listings.html">Popular Cars</a></li>
+                </ul>
+              </li>
+              <li class="menu__item">
+                <a href="blog.html" class="menu__link dropdown">Blog</a>
+                <ul class="dropdown__menu">
+                  <li><a href="blog.html">Latest Posts</a></li>
+                  <li><a href="blog.html">News</a></li>
+                </ul>
+              </li>
+              <li class="menu__item">
+                <a href="pages.html" class="menu__link dropdown">Pages</a>
+                <ul class="dropdown__menu">
+                  <li><a href="pages.html#top">Home</a></li>
+                  <li><a href="pages.html#vehicles">Cars Listings</a></li>
+                  <li><a href="pages.html#browse">Browse Types</a></li>
+                  <li><a href="pages.html#specials">Special Offers</a></li>
+                  <li><a href="pages.html#reviews">Customer Reviews</a></li>
+                  <li><a href="pages.html#team">Our Team</a></li>
+                  <li><a href="pages.html#footer">Footer Info</a></li>
+                </ul>
+              </li>
+              <li class="menu__item">
+                <a href="#about" class="menu__link">About</a>
+              </li>
+              <li class="menu__item">
+                <a href="#contact" class="menu__link">Contact</a>
+              </li>
+            </ul>
+          </nav>
+
+          <ul class="menu__login">
+            <li class="menu__login-item">
+              <a href="#" class="menu__login-link" id="openModal">
+                <img
+                  src="images/Icon.svg"
+                  alt="User icon"
+                  class="menu__login-icon"
+                />
+                Sign in
+              </a>
+            </li>
+          </ul>
+
+          <button class="header__btn">Submit Listing</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="top" class="top">
+        <div class="container">
+          <div class="top__inner">
+            <button class="top__arrow-prev">❮</button>
+            <button class="top__arrow-next">❯</button>
+
+            <div class="top__content">
+              <p class="top__price">$35,000</p>
+              <h1 class="top__title">Mercedes-Benz, C Class</h1>
+              <ul class="top__features">
+                <li class="top__feature">
+                  <img src="images/petrol.svg" alt="Petrol" />
+                  <span>Petrol</span>
+                </li>
+                <li class="top__feature">
+                  <img src="images/miles.svg" alt="100 Miles" />
+                  <span>100 Miles</span>
+                </li>
+                <li class="top__feature">
+                  <img src="images/gear.svg" alt="Automatic" />
+                  <span>Automatic</span>
+                </li>
+              </ul>
+              <a href="#" class="top__btn"
+                >Learn More <img src="images/arrow.svg" alt=""
+              /></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="browse" class="browse">
+        <div class="container">
+          <div class="browse__top">
+            <h2 class="browse__title">Browse by Type</h2>
+            <a href="#" class="browse__view"
+              >View All <img src="images/arrow.svg" alt=""
+            /></a>
+          </div>
+          <ul class="browse__list">
+            <li class="browse__item">
+              <img src="images/suv.svg" alt="SUV" />
+              <span>SUV</span>
+            </li>
+            <li class="browse__item">
+              <img src="images/sedan.svg" alt="Sedan" />
+              <span>Sedan</span>
+            </li>
+            <li class="browse__item">
+              <img src="images/hatchback.svg" alt="Hatchback" />
+              <span>Hatchback</span>
+            </li>
+            <li class="browse__item">
+              <img src="images/coupe.svg" alt="Coupe" />
+              <span>Coupe</span>
+            </li>
+            <li class="browse__item">
+              <img src="images/hybrid.svg" alt="Hybrid" />
+              <span>Hybrid</span>
+            </li>
+            <li class="browse__item">
+              <img src="images/convertible.svg" alt="Convertible" />
+              <span>Convertible</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="vehicles" class="vehicles">
+        <div class="container">
+          <div class="vehicles__top">
+            <h2 class="vehicles__title">Explore All Vehicles</h2>
+            <a href="#" class="vehicles__view"
+              >View All <img src="images/arrow.svg" alt=""
+            /></a>
+          </div>
+
+          <ul class="vehicles__tabs">
+            <li class="vehicles__tab">
+              <a href="#recent">Recent Cars</a>
+            </li>
+            <li class="vehicles__tab">
+              <a href="#featured">Featured Cars</a>
+            </li>
+            <li class="vehicles__tab">
+              <a href="#popular">Popular Cars</a>
+            </li>
+          </ul>
+
+          <div class="vehicles__list">
+            <div class="vehicle-card">
+              <div class="vehicle_card__image">
+                <img src="images/toyota.jpg" alt="Toyota Camry" />
+
+                <span class="vehicle_card__badge">Great Price</span>
+
+                <button class="vehicle_card__save">
+                  <img src="images/save.svg" alt="Save" />
+                </button>
+              </div>
+
+              <div class="vehicle_card__content">
+                <h3 class="vehicle_card__title">Toyota Camry New</h3>
+
+                <p class="vehicle_card__subtitle">
+                  3.5 D5 PowerPulse Momentum 5dr AW…
+                </p>
+
+                <ul class="vehicle_card__features">
+                  <li>
+                    <img src="images/milesch.svg" alt="" />
+                    <span>20 Miles</span>
+                  </li>
+                  <li>
+                    <img src="images/petrolch.svg" alt="" />
+                    <span>Petrol</span>
+                  </li>
+                  <li>
+                    <img src="images/gearch.svg" alt="" />
+                    <span>Automatic</span>
+                  </li>
+                </ul>
+
+                <div class="vehicle_card__bottom">
+                  <span class="vehicle_card__price">$40,000</span>
+
+                  <a href="#" class="vehicle_card__link">
+                    View Details
+                    <img src="images/arrowb.svg" alt="" />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="vehicle-card">
+              <div class="vehicle_card__image">
+                <img src="images/tcross.jpg" alt="T-Cross" />
+
+                <button class="vehicle_card__save">
+                  <img src="images/save.svg" alt="Save" />
+                </button>
+              </div>
+
+              <div class="vehicle_card__content">
+                <h3 class="vehicle_card__title">T-Cross – 2023</h3>
+
+                <p class="vehicle_card__subtitle">
+                  4.0 D5 PowerPulse Momentum 5dr AW…
+                </p>
+
+                <ul class="vehicle_card__features">
+                  <li>
+                    <img src="images/milesch.svg" alt="" />
+                    <span>15 Miles</span>
+                  </li>
+                  <li>
+                    <img src="images/petrolch.svg" alt="" />
+                    <span>Petrol</span>
+                  </li>
+                  <li>
+                    <img src="images/gearch.svg" alt="" />
+                    <span>CVT</span>
+                  </li>
+                </ul>
+
+                <div class="vehicle_card__bottom">
+                  <span class="vehicle_card__price">$15,000</span>
+
+                  <a href="#" class="vehicle_card__link">
+                    View Details
+                    <img src="images/arrowb.svg" alt="" />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="vehicle-card">
+              <div class="vehicle_card__image">
+                <img src="images/cclass.jpg" alt="C-Class" />
+
+                <button class="vehicle_card__save">
+                  <img src="images/save.svg" alt="Save" />
+                </button>
+              </div>
+
+              <div class="vehicle_card__content">
+                <h3 class="vehicle_card__title">C-Class – 2023</h3>
+
+                <p class="vehicle_card__subtitle">
+                  4.0 D5 PowerPulse Momentum 5dr AW…
+                </p>
+
+                <ul class="vehicle_card__features">
+                  <li>
+                    <img src="images/milesch.svg" alt="" />
+                    <span>50 Miles</span>
+                  </li>
+                  <li>
+                    <img src="images/petrolch.svg" alt="" />
+                    <span>Petrol</span>
+                  </li>
+                  <li>
+                    <img src="images/gearch.svg" alt="" />
+                    <span>Automatic</span>
+                  </li>
+                </ul>
+
+                <div class="vehicle_card__bottom">
+                  <span class="vehicle_card__price">$150,000</span>
+
+                  <a href="#" class="vehicle_card__link">
+                    View Details
+                    <img src="images/arrowb.svg" alt="" />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="vehicle-card">
+              <div class="vehicle_card__image">
+                <img src="images/fordtransit.jpg" alt="Ford Transit" />
+
+                <span class="vehicle_card__badge">Great Price</span>
+
+                <button class="vehicle_card__save">
+                  <img src="images/save.svg" alt="Save" />
+                </button>
+              </div>
+
+              <div class="vehicle_card__content">
+                <h3 class="vehicle_card__title">Ford Transit – 2021</h3>
+
+                <p class="vehicle_card__subtitle">
+                  4.0 D5 PowerPulse Momentum 5dr AW…
+                </p>
+
+                <ul class="vehicle_card__features">
+                  <li>
+                    <img src="images/milesch.svg" alt="" />
+                    <span>2500 Miles</span>
+                  </li>
+                  <li>
+                    <img src="images/petrolch.svg" alt="" />
+                    <span>Diesel</span>
+                  </li>
+                  <li>
+                    <img src="images/gearch.svg" alt="" />
+                    <span>Manual</span>
+                  </li>
+                </ul>
+
+                <div class="vehicle_card__bottom">
+                  <span class="vehicle_card__price">$22,000</span>
+
+                  <a href="#" class="vehicle_card__link">
+                    View Details
+                    <img src="images/arrowb.svg" alt="" />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="vehicle-card">
+              <div class="vehicle_card__image">
+                <img src="images/newglc.jpg" alt="New GLC" />
+
+                <span class="vehicle_card__badgeblue">Low Mileage</span>
+
+                <button class="vehicle_card__save">
+                  <img src="images/save.svg" alt="Save" />
+                </button>
+              </div>
+
+              <div class="vehicle_card__content">
+                <h3 class="vehicle_card__title">New GLC – 2023</h3>
+
+                <p class="vehicle_card__subtitle">
+                  4.0 D5 PowerPulse Momentum 5dr AW…
+                </p>
+
+                <ul class="vehicle_card__features">
+                  <li>
+                    <img src="images/milesch.svg" alt="" />
+                    <span>50 Miles</span>
+                  </li>
+                  <li>
+                    <img src="images/petrolch.svg" alt="" />
+                    <span>Petrol</span>
+                  </li>
+                  <li>
+                    <img src="images/gearch.svg" alt="" />
+                    <span>Automatic</span>
+                  </li>
+                </ul>
+
+                <div class="vehicle_card__bottom">
+                  <span class="vehicle_card__price">$95,000</span>
+
+                  <a href="#" class="vehicle_card__link">
+                    View Details
+                    <img src="images/arrowb.svg" alt="" />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="vehicle-card">
+              <div class="vehicle_card__image">
+                <img src="images/audi.jpg" alt="Audi" />
+
+                <button class="vehicle_card__save">
+                  <img src="images/save.svg" alt="Save" />
+                </button>
+              </div>
+
+              <div class="vehicle_card__content">
+                <h3 class="vehicle_card__title">Audi A6 3.5 – New</h3>
+
+                <p class="vehicle_card__subtitle">
+                  3.5 D5 PowerPulse Momentum 5dr AW…
+                </p>
+
+                <ul class="vehicle_card__features">
+                  <li>
+                    <img src="images/milesch.svg" alt="" />
+                    <span>100 Miles</span>
+                  </li>
+                  <li>
+                    <img src="images/petrolch.svg" alt="" />
+                    <span>Petrol</span>
+                  </li>
+                  <li>
+                    <img src="images/gearch.svg" alt="" />
+                    <span>Automatic</span>
+                  </li>
+                </ul>
+
+                <div class="vehicle_card__bottom">
+                  <span class="vehicle_card__price">$58,000</span>
+
+                  <a href="#" class="vehicle_card__link">
+                    View Details
+                    <img src="images/arrowb.svg" alt="" />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="vehicle-card">
+              <div class="vehicle_card__image">
+                <img src="images/altis.jpg" alt="Corolla Altis" />
+
+                <button class="vehicle_card__save">
+                  <img src="images/save.svg" alt="Save" />
+                </button>
+              </div>
+
+              <div class="vehicle_card__content">
+                <h3 class="vehicle_card__title">Corolla Altis – 2023</h3>
+
+                <p class="vehicle_card__subtitle">
+                  3.5 D5 PowerPulse Momentum 5dr AW…
+                </p>
+
+                <ul class="vehicle_card__features">
+                  <li>
+                    <img src="images/milesch.svg" alt="" />
+                    <span>15000 Miles</span>
+                  </li>
+                  <li>
+                    <img src="images/petrolch.svg" alt="" />
+                    <span>Petrol</span>
+                  </li>
+                  <li>
+                    <img src="images/gearch.svg" alt="" />
+                    <span>CVT</span>
+                  </li>
+                </ul>
+
+                <div class="vehicle_card__bottom">
+                  <span class="vehicle_card__price">$45,000</span>
+
+                  <a href="#" class="vehicle_card__link">
+                    View Details
+                    <img src="images/arrowb.svg" alt="" />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="vehicle-card">
+              <div class="vehicle_card__image">
+                <img src="images/explorer.jpg" alt="Ford Explorer" />
+
+                <span class="vehicle_card__badge">Great Price</span>
+
+                <button class="vehicle_card__save">
+                  <img src="images/save.svg" alt="Save" />
+                </button>
+              </div>
+
+              <div class="vehicle_card__content">
+                <h3 class="vehicle_card__title">Ford Explorer 2023</h3>
+
+                <p class="vehicle_card__subtitle">
+                  3.5 D5 PowerPulse Momentum 5dr AW…
+                </p>
+
+                <ul class="vehicle_card__features">
+                  <li>
+                    <img src="images/milesch.svg" alt="" />
+                    <span>10 Miles</span>
+                  </li>
+                  <li>
+                    <img src="images/petrolch.svg" alt="" />
+                    <span>Diesel</span>
+                  </li>
+                  <li>
+                    <img src="images/gearch.svg" alt="" />
+                    <span>CVT</span>
+                  </li>
+                </ul>
+
+                <div class="vehicle_card__bottom">
+                  <span class="vehicle_card__price">$35,000</span>
+
+                  <a href="#" class="vehicle_card__link">
+                    View Details
+                    <img src="images/arrowb.svg" alt="" />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="promo">
+        <div class="container">
+          <div class="promo__content">
+            <div class="promo__left">
+              <h2 class="promo__title">Online, in-person, everywhere</h2>
+
+              <p class="promo__text">
+                Choose from thousands of vehicles from multiple brands and buy
+                online with Click & Drive, or visit us at one of our dealerships
+                today.
+              </p>
+
+              <a class="promo__button" href="#">
+                Get Started
+                <img src="images/arroww.svg" alt="" />
+              </a>
+            </div>
+
+            <div class="promo__image-container">
+              <img
+                class="promo__image"
+                src="images/promo-car.jpg"
+                alt="White luxury car"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="why-choose-us">
+        <div class="container">
+          <h2>Why Choose Us?</h2>
+
+          <div class="items">
+            <div class="item">
+              <img src="images/finance.svg" alt="" />
+              <h3>Special Financing Offers</h3>
+              <p>
+                Our stress-free finance department that can find financial
+                solutions to save you money.
+              </p>
+            </div>
+
+            <div class="item">
+              <img src="images/dealership.svg" alt="" />
+              <h3>Trusted Car Dealership</h3>
+              <p>
+                Our stress-free finance department that can find financial
+                solutions to save you money.
+              </p>
+            </div>
+
+            <div class="item">
+              <img src="images/pricing.svg" alt="" />
+              <h3>Transparent Pricing</h3>
+              <p>
+                Our stress-free finance department that can find financial
+                solutions to save you money.
+              </p>
+            </div>
+
+            <div class="item">
+              <img src="images/service.svg" alt="" />
+              <h3>Expert Car Service</h3>
+              <p>
+                Our stress-free finance department that can find financial
+                solutions to save you money.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="specials">
+        <div class="container">
+          <div class="specials__top">
+            <h2 class="specials__title">Specials</h2>
+
+            <a href="#" class="specials__view">
+              View All
+              <img src="images/arrow.svg" alt="" />
+            </a>
+          </div>
+
+          <div class="vehicles__list">
+            <div class="vehicle-card">
+              <div class="vehicle_card__image">
+                <img src="images/cclass.jpg" alt="C-Class" />
+
+                <button class="vehicle_card__save">
+                  <img src="images/save.svg" alt="" />
+                </button>
+              </div>
+
+              <div class="vehicle_card__content">
+                <h3 class="vehicle_card__title">C-Class – 2023</h3>
+
+                <p class="vehicle_card__subtitle">
+                  4.0 D5 PowerPulse Momentum 5dr AW…
+                </p>
+
+                <ul class="vehicle_card__features">
+                  <li>
+                    <img src="images/milesch.svg" alt="" />
+                    <span>50 Miles</span>
+                  </li>
+                  <li>
+                    <img src="images/petrolch.svg" alt="" />
+                    <span>Petrol</span>
+                  </li>
+                  <li>
+                    <img src="images/gearch.svg" alt="" />
+                    <span>Automatic</span>
+                  </li>
+                </ul>
+
+                <div class="vehicle_card__bottom">
+                  <span class="vehicle_card__price">$150,000</span>
+
+                  <a href="#" class="vehicle_card__link">
+                    View Details
+                    <img src="images/arrowb.svg" alt="" />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="vehicle-card">
+              <div class="vehicle_card__image">
+                <img src="images/fordtransit.jpg" alt="Ford Transit" />
+
+                <span class="vehicle_card__badge">Great Price</span>
+
+                <button class="vehicle_card__save">
+                  <img src="images/save.svg" alt="" />
+                </button>
+              </div>
+
+              <div class="vehicle_card__content">
+                <h3 class="vehicle_card__title">Ford Transit – 2021</h3>
+
+                <p class="vehicle_card__subtitle">
+                  4.0 D5 PowerPulse Momentum 5dr AW…
+                </p>
+
+                <ul class="vehicle_card__features">
+                  <li>
+                    <img src="images/milesch.svg" alt="" />
+                    <span>2500 Miles</span>
+                  </li>
+                  <li>
+                    <img src="images/petrolch.svg" alt="" />
+                    <span>Diesel</span>
+                  </li>
+                  <li>
+                    <img src="images/gearch.svg" alt="" />
+                    <span>Manual</span>
+                  </li>
+                </ul>
+
+                <div class="vehicle_card__bottom">
+                  <span class="vehicle_card__price">$22,000</span>
+
+                  <a href="#" class="vehicle_card__link">
+                    View Details
+                    <img src="images/arrowb.svg" alt="" />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="vehicle-card">
+              <div class="vehicle_card__image">
+                <img src="images/newglc.jpg" alt="New GLC" />
+
+                <span class="vehicle_card__badgeblue">Low Mileage</span>
+
+                <button class="vehicle_card__save">
+                  <img src="images/save.svg" alt="" />
+                </button>
+              </div>
+
+              <div class="vehicle_card__content">
+                <h3 class="vehicle_card__title">New GLC – 2023</h3>
+
+                <p class="vehicle_card__subtitle">
+                  4.0 D5 PowerPulse Momentum 5dr AW…
+                </p>
+
+                <ul class="vehicle_card__features">
+                  <li>
+                    <img src="images/milesch.svg" alt="" />
+                    <span>50 Miles</span>
+                  </li>
+                  <li>
+                    <img src="images/petrolch.svg" alt="" />
+                    <span>Petrol</span>
+                  </li>
+                  <li>
+                    <img src="images/gearch.svg" alt="" />
+                    <span>Automatic</span>
+                  </li>
+                </ul>
+
+                <div class="vehicle_card__bottom">
+                  <span class="vehicle_card__price">$95,000</span>
+
+                  <a href="#" class="vehicle_card__link">
+                    View Details
+                    <img src="images/arrowb.svg" alt="" />
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="vehicle-card">
+              <div class="vehicle_card__image">
+                <img src="images/audi.jpg" alt="Audi" />
+
+                <button class="vehicle_card__save">
+                  <img src="images/save.svg" alt="" />
+                </button>
+              </div>
+
+              <div class="vehicle_card__content">
+                <h3 class="vehicle_card__title">Audi A6 3.5 – New</h3>
+
+                <p class="vehicle_card__subtitle">
+                  3.5 D5 PowerPulse Momentum 5dr AW…
+                </p>
+
+                <ul class="vehicle_card__features">
+                  <li>
+                    <img src="images/milesch.svg" alt="" />
+                    <span>100 Miles</span>
+                  </li>
+                  <li>
+                    <img src="images/petrolch.svg" alt="" />
+                    <span>Petrol</span>
+                  </li>
+                  <li>
+                    <img src="images/gearch.svg" alt="" />
+                    <span>Automatic</span>
+                  </li>
+                </ul>
+
+                <div class="vehicle_card__bottom">
+                  <span class="vehicle_card__price">$58,000</span>
+
+                  <a href="#" class="vehicle_card__link">
+                    View Details
+                    <img src="images/arrowb.svg" alt="" />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="specials__arrows">
+            <button class="specials__arrow-prev">❮</button>
+            <button class="specials__arrow-next">❯</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews">
+        <div class="container">
+          <div class="reviews__top">
+            <h2 class="reviews__title">What our customers say</h2>
+
+            <p class="reviews__rating">
+              Rated 4.7 / 5 based on 28,370 reviews Showing our 4 & 5 star
+              reviews
+            </p>
+          </div>
+
+          <div class="reviews__slider">
+            <button class="reviews__arrow reviews__arrow-prev">❮</button>
+
+            <div class="reviews__list">
+              <div class="review-card">
+                <div class="review-card__header">
+                  <div class="review-card__stars">
+                    <img src="images/star.svg" alt="" />
+                    <img src="images/star.svg" alt="" />
+                    <img src="images/star.svg" alt="" />
+                    <img src="images/star.svg" alt="" />
+                    <img src="images/star.svg" alt="" />
+                  </div>
+
+                  <div class="review-card__verified">
+                    <img src="images/verified.svg" alt="" />
+                    <span>Verified</span>
+                  </div>
+                </div>
+
+                <h3 class="review-card__title">
+                  Sales process was simple and easy
+                </h3>
+
+                <p class="review-card__text">
+                  Sales process was simple and easy. Maximillion was friendly
+                  and I didn’t feel...
+                </p>
+
+                <span class="review-card__author"> Ali Tufan </span>
+              </div>
+
+              <div class="review-card">
+                <div class="review-card__header">
+                  <div class="review-card__stars">
+                    <img src="images/star.svg" alt="" />
+                    <img src="images/star.svg" alt="" />
+                    <img src="images/star.svg" alt="" />
+                    <img src="images/star.svg" alt="" />
+                    <img src="images/star-empty.svg" alt="" />
+                  </div>
+
+                  <div class="review-card__verified">
+                    <img src="images/verified.svg" alt="" />
+                    <span>Verified</span>
+                  </div>
+                </div>
+
+                <h3 class="review-card__title">Good job for project</h3>
+
+                <p class="review-card__text">
+                  Sales process was simple and easy. Maximillion was friendly
+                  and I didn’t feel...
+                </p>
+
+                <span class="review-card__author"> John Doe </span>
+              </div>
+
+              <div class="review-card">
+                <div class="review-card__header">
+                  <div class="review-card__stars">
+                    <img src="images/star.svg" alt="" />
+                    <img src="images/star.svg" alt="" />
+                    <img src="images/star-empty.svg" alt="" />
+                    <img src="images/star-empty.svg" alt="" />
+                    <img src="images/star-empty.svg" alt="" />
+                  </div>
+
+                  <div class="review-card__verified">
+                    <img src="images/verified.svg" alt="" />
+                    <span>Verified</span>
+                  </div>
+                </div>
+
+                <h3 class="review-card__title">
+                  Sales process was simple and easy
+                </h3>
+
+                <p class="review-card__text">
+                  At Voiture what matters to us is making your car search and
+                  buying .
+                </p>
+
+                <span class="review-card__author"> Brooklyn Simmons </span>
+              </div>
+
+              <div class="review-card">
+                <div class="review-card__header">
+                  <div class="review-card__stars">
+                    <img src="images/star.svg" alt="" />
+                    <img src="images/star.svg" alt="" />
+                    <img src="images/star.svg" alt="" />
+                    <img src="images/star.svg" alt="" />
+                    <img src="images/star.svg" alt="" />
+                  </div>
+
+                  <div class="review-card__verified">
+                    <img src="images/verified.svg" alt="" />
+                    <span>Verified</span>
+                  </div>
+                </div>
+
+                <h3 class="review-card__title">Good job for project</h3>
+
+                <p class="review-card__text">
+                  Sales process was simple and easy. Maximillion was friendly
+                  and I didn’t feel...
+                </p>
+
+                <span class="review-card__author"> Augusta Silva </span>
+              </div>
+            </div>
+
+            <button class="reviews__arrow reviews__arrow-next">❯</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="team">
+        <div class="container">
+          <div class="team__top">
+            <h2 class="team__title">Our Team</h2>
+
+            <a href="#" class="team__view-all">
+              View All
+              <img src="images/arrow.svg" alt="" />
+            </a>
+          </div>
+
+          <div class="team__list">
+            <div class="team-card">
+              <img
+                class="team-card__image"
+                src="images/team-1.jpg"
+                alt="Courtney Henry"
+              />
+
+              <h3 class="team-card__name">Courtney Henry</h3>
+              <p class="team-card__position">Development Manager</p>
+            </div>
+
+            <div class="team-card">
+              <img
+                class="team-card__image"
+                src="images/team-2.jpg"
+                alt="Jerome Bell"
+              />
+
+              <h3 class="team-card__name">Jerome Bell</h3>
+              <p class="team-card__position">Software Tester</p>
+            </div>
+
+            <div class="team-card">
+              <img
+                class="team-card__image"
+                src="images/team-3.jpg"
+                alt="Arlene McCoy"
+              />
+
+              <h3 class="team-card__name">Arlene McCoy</h3>
+              <p class="team-card__position">Software Developer</p>
+            </div>
+
+            <div class="team-card">
+              <img
+                class="team-card__image"
+                src="images/team-4.jpg"
+                alt="Jenny Wilson"
+              />
+
+              <h3 class="team-card__name">Jenny Wilson</h3>
+              <p class="team-card__position">UI/UX Designer</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="inspiration">
+        <div class="container">
+          <h2>Need Some Inspiration?</h2>
+
+          <div class="filters">
+            <span class="filter-item">Automatics Cars</span>
+            <span class="filter-item">SUVs</span>
+            <span class="filter-item">Electrics Cars</span>
+            <span class="filter-item">New in Stock</span>
+            <span class="filter-item">Petrol</span>
+            <span class="filter-item">Diesel</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="app">
+        <div class="container">
+          <div class="app__content">
+            <div class="app__left">
+              <h2>
+                Shop Used Cars, Whether You're <br />
+                On The Lot Or On The Go
+              </h2>
+
+              <p>
+                Download our app to save cars and create alerts, scan window
+                stickers on our lot for more details, <br />
+                and even call dibs on a car by holding it for up to 7 days.
+              </p>
+
+              <div class="app__buttons">
+                <a href="#" class="store-btn">
+                  <img src="images/apple.svg" alt="Apple" />
+                  <span>
+                    Download on the <br />
+                    Apple Store
+                  </span>
+                </a>
+
+                <a href="#" class="store-btn">
+                  <img src="images/google.svg" alt="Google Play" />
+                  <span>
+                    Get it on <br />
+                    Google Play
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="brands">
+        <div class="container">
+          <div class="brands__top">
+            <h2 class="brands__title">Explore Our Premium Brands</h2>
+
+            <a href="#" class="brands__view-all">
+              Show All Brands
+              <img src="images/arrow.svg" alt="arrow" />
+            </a>
+          </div>
+
+          <div class="brands__list">
+            <div class="brands__item">
+              <img src="images/audil.svg" alt="Audi" />
+              <p>Audi</p>
+            </div>
+
+            <div class="brands__item">
+              <img src="images/bmwl.svg" alt="BMW" />
+              <p>BMW</p>
+            </div>
+
+            <div class="brands__item">
+              <img src="images/fordl.svg" alt="Ford" />
+              <p>Ford</p>
+            </div>
+
+            <div class="brands__item">
+              <img src="images/mercedesl.svg" alt="Mercedes Benz" />
+              <p>Mercedes Benz</p>
+            </div>
+
+            <div class="brands__item">
+              <img src="images/peugeotl.svg" alt="Peugeot" />
+              <p>Peugeot</p>
+            </div>
+
+            <div class="brands__item">
+              <img src="images/volkswagenl.svg" alt="Volkswagen" />
+              <p>Volkswagen</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="hero">
+        <div class="container">
+          <div class="hero__content">
+            <h1 class="hero__title">
+              We Make Finding The<br />
+              Right Car Simple
+            </h1>
+
+            <a href="#" class="hero__btn">
+              Find Out More
+              <img src="images/arroww.svg" alt="arrow" />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="container">
+          <div class="footer__top">
+            <div class="footer__subscribe">
+              <h2>Join CarHut</h2>
+              <p>Receive pricing updates, shopping tips & more!</p>
+            </div>
+
+            <form class="footer__form">
+              <input type="email" placeholder="Your email address" />
+              <button type="submit">Sign Up</button>
+            </form>
+          </div>
+
+          <div class="footer__content">
+            <div class="footer__column">
+              <h4>Company</h4>
+              <ul>
+                <li>About Us</li>
+                <li>Blog</li>
+                <li>Services</li>
+                <li>FAQs</li>
+                <li>Terms</li>
+                <li>Contact Us</li>
+              </ul>
+            </div>
+
+            <div class="footer__column">
+              <h4>Quick Links</h4>
+              <ul>
+                <li>Get in Touch</li>
+                <li>Help center</li>
+                <li>Live chat</li>
+                <li>How it works</li>
+              </ul>
+            </div>
+
+            <div class="footer__column">
+              <h4>Our Brands</h4>
+              <ul>
+                <li>Toyota</li>
+                <li>Porsche</li>
+                <li>Audi</li>
+                <li>BMW</li>
+                <li>Ford</li>
+                <li>Nissan</li>
+                <li>Peugeot</li>
+                <li>Volkswagen</li>
+              </ul>
+            </div>
+
+            <div class="footer__column">
+              <h4>Vehicles Type</h4>
+              <ul>
+                <li>Sedan</li>
+                <li>Hatchback</li>
+                <li>SUV</li>
+                <li>Hybrid</li>
+                <li>Electric</li>
+                <li>Coupe</li>
+                <li>Truck</li>
+                <li>Convertible</li>
+              </ul>
+            </div>
+
+            <div class="footer__column">
+              <h4>Sale Hours</h4>
+              <p>Monday – Friday: 09:00AM – 09:00 PM</p>
+              <p>Saturday: 09:00AM – 07:00PM</p>
+              <p>Sunday: Closed</p>
+
+              <h4>Connect With Us</h4>
+              <div class="footer__socials">
+                <a href="#">
+                  <img src="images/facebook.svg" alt="facebook" />
+                </a>
+                <a href="#">
+                  <img src="images/twitter.svg" alt="twitter" />
+                </a>
+                <a href="#">
+                  <img src="images/instagram.svg" alt="instagram" />
+                </a>
+                <a href="#">
+                  <img src="images/linkedin.svg" alt="linkedin" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <p>© 2025 exemple.com. All rights reserved.</p>
+          <div class="footer__links">
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Notice</a>
+          </div>
+        </div>
+      </footer>
+
+      <a href="#" class="scroll-top">
+        <img src="images/arrow-up.svg" alt="up" />
+      </a>
+    </main>
+
+    <section class="comments">
+      <div class="container">
+        <h2 class="comments__title">Коментарі</h2>
+
+        <div id="comments-list"></div>
+
+        <div id="pagination"></div>
+
+        <div id="add-comment"></div>
+      </div>
+    </section>
+
+    <div class="modal" id="modal">
+      <div class="modal__content modal-login">
+        <span class="modal__close" id="closeModal">&times;</span>
+
+        <h2 class="modal__title">Sign In</h2>
+
+        <p class="modal__text">Enter your details to sign in or register</p>
+
+        <input type="text" class="modal__firstname" placeholder="First name" />
+        <input type="text" class="modal__lastname" placeholder="Last name" />
+        <input type="email" class="modal__email" placeholder="Email" />
+        <input type="password" class="modal__password" placeholder="Password" />
+
+        <div class="modal__remember">
+          <input type="checkbox" id="remember" />
+          <label for="remember">Remember me</label>
+        </div>
+
+        <button class="modal__btn" id="authBtn">Sign In</button>
+
+        <p id="modalMsg" style="margin-top: 8px"></p>
+
+        <p class="modal__policy">
+          By registering a new account, you agree to the Terms of Use and
+          Privacy Policy
+        </p>
+      </div>
+    </div>
+
+    <div class="modal" id="submitModal">
+      <div class="modal__content modal-submit">
+        <span class="modal__close" id="closeSubmit">&times;</span>
+
+        <section class="submit">
+          <div class="container">
+            <h1 class="submit__title">Submit Listing</h1>
+
+            <form class="submit-form">
+              <div class="form-group">
+                <label>Car Name</label>
+                <input type="text" placeholder="For example: BMW X5 2023" />
+              </div>
+
+              <div class="form-group">
+                <label>Vehicle Type</label>
+                <select>
+                  <option>SUV</option>
+                  <option>Sedan</option>
+                  <option>Hatchback</option>
+                  <option>Coupe</option>
+                  <option>Convertible</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>Photos</label>
+                <input type="file" multiple />
+              </div>
+
+              <div class="form-row">
+                <input type="number" placeholder="Price" />
+                <input type="number" placeholder="Year" />
+              </div>
+
+              <div class="form-row">
+                <input type="number" placeholder="Mileage" />
+
+                <select>
+                  <option>Fuel</option>
+                  <option>Petrol</option>
+                  <option>Diesel</option>
+                  <option>Electric</option>
+                  <option>Hybrid</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <select>
+                  <option>Transmission</option>
+                  <option>Automatic</option>
+                  <option>Manual</option>
+                  <option>CVT</option>
+                </select>
+
+                <input type="text" placeholder="City" />
+              </div>
+
+              <div class="form-group">
+                <label>Description</label>
+                <textarea placeholder="Describe the car"></textarea>
+              </div>
+
+              <h3>Contact Information</h3>
+
+              <div class="form-group">
+                <input type="text" placeholder="Name" />
+              </div>
+
+              <div class="form-group">
+                <input type="tel" placeholder="Phone" />
+              </div>
+
+              <div class="form-group">
+                <input type="email" placeholder="Email" />
+              </div>
+
+              <button type="submit" class="submit-btn">Publish</button>
+            </form>
+          </div>
+        </section>
+      </div>
+    </div>
+    <div id="react-widget"></div>
+
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script type="text/babel" src="js/react-app.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/comments.js"></script>
+  </body>
+</html>

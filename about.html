@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>CarHut</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="header header-green">
+      <div class="container">
+        <div class="header__inner">
+          <a href="#" class="logo">
+            <img src="images/logo.svg" alt="" />
+          </a>
+
+          <nav class="menu">
+            <ul class="menu__list">
+              <li class="menu__item">
+                <a href="index.html" class="menu__link dropdown">Home</a>
+
+                <ul class="dropdown__menu">
+                  <li><a href="index.html#top">Main Home</a></li>
+                  <li><a href="index.html#reviews">Customer Reviews</a></li>
+                  <li><a href="index.html#team">Our Team</a></li>
+                </ul>
+              </li>
+              <li class="menu__item">
+                <a href="listings.html" class="menu__link dropdown">Listings</a>
+                <ul class="dropdown__menu">
+                  <li><a href="listings.html">All Listings</a></li>
+                  <li><a href="listings.html">Featured Cars</a></li>
+                  <li><a href="listings.html">Popular Cars</a></li>
+                </ul>
+              </li>
+              <li class="menu__item">
+                <a href="blog.html" class="menu__link dropdown">Blog</a>
+                <ul class="dropdown__menu">
+                  <li><a href="blog.html">Latest Posts</a></li>
+                  <li><a href="blog.html">News</a></li>
+                </ul>
+              </li>
+              <li class="menu__item">
+                <a href="pages.html" class="menu__link dropdown">Pages</a>
+                <ul class="dropdown__menu">
+                  <li><a href="pages.html#top">Home</a></li>
+                  <li><a href="pages.html#vehicles">Cars Listings</a></li>
+                  <li><a href="pages.html#browse">Browse Types</a></li>
+                  <li><a href="pages.html#specials">Special Offers</a></li>
+                  <li><a href="pages.html#reviews">Customer Reviews</a></li>
+                  <li><a href="pages.html#team">Our Team</a></li>
+                  <li><a href="pages.html#footer">Footer Info</a></li>
+                </ul>
+              </li>
+              <li class="menu__item">
+                <a href="#footer" class="menu__link">Contact</a>
+              </li>
+            </ul>
+          </nav>
+
+          <ul class="menu__login">
+            <li class="menu__login-item">
+              <a href="#" class="menu__login-link" id="openModal">
+                <img
+                  src="images/Icon.svg"
+                  alt="User icon"
+                  class="menu__login-icon"
+                />
+                Sign in
+              </a>
+            </li>
+          </ul>
+
+          <button class="header__btn">Submit Listing</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="about-advantages">
+        <div class="container">
+          <h2 class="about-advantages__title">Benefits CarHut</h2>
+
+          <div class="about-advantages__grid">
+            <div class="about-adv">
+              <span class="about-adv__num">1</span>
+              <h3>High Quality Service</h3>
+              <p>
+                CarHub is a platform for car buyers and sellers. We provide
+                professional advice, help you choose the perfect car or quickly
+                sell your own. You get full support at every stage - from
+                placing an ad to completing the transaction.
+              </p>
+            </div>
+
+            <div class="about-adv">
+              <span class="about-adv__num">2</span>
+              <h3>Flexible Financing</h3>
+              <p>
+                For buyers, we offer favorable lending and leasing conditions,
+                allowing you to purchase a car without unnecessary difficulties.
+                For sellers - more chances to quickly find a client thanks to a
+                convenient platform and a wide audience.
+              </p>
+            </div>
+
+            <div class="about-adv">
+              <span class="about-adv__num">3</span>
+              <h3>Easy Selling Process</h3>
+              <p>
+                It only takes a few minutes to place an ad. You can easily add
+                your car, manage your information, and communicate with
+                potential buyers directly, saving time and resources.
+              </p>
+            </div>
+
+            <div class="about-adv">
+              <span class="about-adv__num">4</span>
+              <h3>Fast Insurance</h3>
+              <p>
+                Buyers can apply for insurance directly on the platform without
+                unnecessary delays. We simplify all processes so that you can
+                focus on the main thing - choosing or selling a car.
+              </p>
+            </div>
+
+            <div class="about-adv">
+              <span class="about-adv__num">5</span>
+              <h3>Trusted & Secure Platform</h3>
+              <p>
+                We provide a safe environment for all users. Verified ads,
+                transparent terms and conditions, and reliable service guarantee
+                a comfortable interaction for both buyers and sellers.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer">
+      <div class="container">
+        <div class="footer__top">
+          <div class="footer__subscribe">
+            <h2>Join CarHut</h2>
+            <p>Receive pricing updates, shopping tips & more!</p>
+          </div>
+
+          <form class="footer__form">
+            <input type="email" placeholder="Your email address" />
+            <button type="submit">Sign Up</button>
+          </form>
+        </div>
+
+        <div class="footer__content">
+          <div class="footer__column">
+            <h4>Company</h4>
+            <ul>
+              <li>About Us</li>
+              <li>Blog</li>
+              <li>Services</li>
+              <li>FAQs</li>
+              <li>Terms</li>
+              <li>Contact Us</li>
+            </ul>
+          </div>
+
+          <div class="footer__column">
+            <h4>Quick Links</h4>
+            <ul>
+              <li>Get in Touch</li>
+              <li>Help center</li>
+              <li>Live chat</li>
+              <li>How it works</li>
+            </ul>
+          </div>
+
+          <div class="footer__column">
+            <h4>Our Brands</h4>
+            <ul>
+              <li>Toyota</li>
+              <li>Porsche</li>
+              <li>Audi</li>
+              <li>BMW</li>
+              <li>Ford</li>
+              <li>Nissan</li>
+              <li>Peugeot</li>
+              <li>Volkswagen</li>
+            </ul>
+          </div>
+
+          <div class="footer__column">
+            <h4>Vehicles Type</h4>
+            <ul>
+              <li>Sedan</li>
+              <li>Hatchback</li>
+              <li>SUV</li>
+              <li>Hybrid</li>
+              <li>Electric</li>
+              <li>Coupe</li>
+              <li>Truck</li>
+              <li>Convertible</li>
+            </ul>
+          </div>
+
+          <div class="footer__column">
+            <h4>Sale Hours</h4>
+            <p>Monday – Friday: 09:00AM – 09:00 PM</p>
+            <p>Saturday: 09:00AM – 07:00PM</p>
+            <p>Sunday: Closed</p>
+
+            <h4>Connect With Us</h4>
+            <div class="footer__socials">
+              <a href="#">
+                <img src="images/facebook.svg" alt="facebook" />
+              </a>
+              <a href="#">
+                <img src="images/twitter.svg" alt="twitter" />
+              </a>
+              <a href="#">
+                <img src="images/instagram.svg" alt="instagram" />
+              </a>
+              <a href="#">
+                <img src="images/linkedin.svg" alt="linkedin" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 exemple.com. All rights reserved.</p>
+        <div class="footer__links">
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Privacy Notice</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal" id="modal">
+      <div class="modal__content modal-login">
+        <span class="modal__close" id="closeModal">&times;</span>
+
+        <h2 class="modal__title">Sign In</h2>
+
+        <p class="modal__text">
+          Enter your phone number to sign in or register
+        </p>
+
+        <input type="text" class="modal__firstname" placeholder="First name" />
+
+        <input type="text" class="modal__lastname" placeholder="Last name" />
+
+        <input type="tel" class="modal__input" placeholder="Phone number" />
+        <input
+          type="text"
+          class="modal__code"
+          placeholder="SMS код"
+          style="display: none"
+        />
+
+        <div class="modal__remember">
+          <input type="checkbox" id="remember" />
+          <label for="remember">Remember me</label>
+        </div>
+
+        <button class="modal__btn">Get code</button>
+
+        <p class="modal__alt" id="altLogin">EMAIL, GOOGLE, FACEBOOK AND MORE</p>
+
+        <p class="modal__policy">
+          By registering a new account, you agree to the Terms of Use and
+          Privacy Policy
+        </p>
+      </div>
+    </div>
+
+    <div class="modal" id="submitModal">
+      <div class="modal__content modal-submit">
+        <span class="modal__close" id="closeSubmit">&times;</span>
+
+        <section class="submit">
+          <div class="container">
+            <h1 class="submit__title">Submit Listing</h1>
+
+            <form class="submit-form">
+              <div class="form-group">
+                <label>Car Name</label>
+                <input type="text" placeholder="For example: BMW X5 2023" />
+              </div>
+
+              <div class="form-group">
+                <label>Vehicle Type</label>
+                <select>
+                  <option>SUV</option>
+                  <option>Sedan</option>
+                  <option>Hatchback</option>
+                  <option>Coupe</option>
+                  <option>Convertible</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>Photos</label>
+                <input type="file" multiple />
+              </div>
+
+              <div class="form-row">
+                <input type="number" placeholder="Price" />
+                <input type="number" placeholder="Year" />
+              </div>
+
+              <div class="form-row">
+                <input type="number" placeholder="Mileage" />
+
+                <select>
+                  <option>Fuel</option>
+                  <option>Petrol</option>
+                  <option>Diesel</option>
+                  <option>Electric</option>
+                  <option>Hybrid</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <select>
+                  <option>Transmission</option>
+                  <option>Automatic</option>
+                  <option>Manual</option>
+                  <option>CVT</option>
+                </select>
+
+                <input type="text" placeholder="City" />
+              </div>
+
+              <div class="form-group">
+                <label>Description</label>
+                <textarea placeholder="Describe the car"></textarea>
+              </div>
+
+              <h3>Contact Information</h3>
+
+              <div class="form-group">
+                <input type="text" placeholder="Name" />
+              </div>
+
+              <div class="form-group">
+                <input type="tel" placeholder="Phone" />
+              </div>
+
+              <div class="form-group">
+                <input type="email" placeholder="Email" />
+              </div>
+
+              <button type="submit" class="submit-btn">Publish</button>
+            </form>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
